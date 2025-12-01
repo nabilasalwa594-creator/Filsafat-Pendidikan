@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktif: Timeline & Game Filsafat Pendidikan</title>
+    
+    <style>
+        /* ==================================== */
+        /* 1. Gaya Dasar dan Umum */
+        /* ==================================== */
+        body {
+            font-family: 'Poppins', sans-serif; /* Mengganti font untuk kesan lebih modern */
+            background-color: #f0f4f8; /* Warna latar belakang lembut */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #007bff, #0056b3); /* Gradien Biru Keren */
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #d9534f; /* Merah untuk Penekanan Periode */
+            border-bottom: 3px solid #ffc107; /* Garis Kuning Pemisah */
+            padding-bottom: 8px;
+            margin-top: 40px;
+            font-size: 2.2em;
+            text-align: center;
+        }
+        
+        h3 {
+            color: #007bff;
+            font-size: 1.6em;
+            margin-top: 25px;
+        }
+
+        .timeline-container {
+            width: 85%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        /* Gaya Card Timeline yang Lebih Menonjol */
+        .timeline-card {
+            background-color: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-left: 8px solid #4CAF50; /* Garis Hijau yang Kuat */
+            transition: all 0.4s ease-in-out;
+        }
+
+        .timeline-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .sub-section {
+            padding: 15px 20px;
+            border-left: 3px solid #ced4da;
+            margin-top: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        /* Icon sebelum List Item */
+        ul li::before {
+            content: "💡";
+            position: absolute;
+            left: -15px;
+            color: #ffc107;
+        }
+        
+        /* ==================================== */
+        /* 2. Gaya Game Interaktif */
+        /* ==================================== */
+        #game-section {
+            background-color: #343a40; /* Latar Belakang Gelap untuk Game */
+            color: white;
+            padding: 50px;
+            margin-top: 50px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        #game-section h2 {
+            color: #ffeb3b; /* Kuning Cerah */
+            border-bottom-color: #ffeb3b;
+            margin-bottom: 30px;
+        }
+
+        #soal-kuis {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .pilihan-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tombol-pilihan {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s, transform 0.2s;
+            width: 250px;
+        }
+
+        .tombol-pilihan:hover {
+            background-color: #0056b3;
+            transform: translateY(-3px);
+        }
+
+        #hasil {
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 1.2em;
+            min-height: 30px; /* Memastikan ruang hasil ada */
+        }
+        
+        .correct {
+            color: #4CAF50; /* Hijau */
+        }
+        
+        .incorrect {
+            color: #ff5722; /* Merah */
+        }
+
+        /* ==================================== */
+        /* 3. Footer */
+        /* ==================================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #dee2e6;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌟 TIMELINE INTERAKTIF FILSAFAT PENDIDIKAN</h1>
+        <p>Jelajahi ide-ide besar yang membentuk cara kita belajar, dari masa kuno hingga kini.</p>
+    </header>
+
+    <div class="timeline-container">
+        
+        <div class="timeline-card">
+            <h2>1. Masa Kuno (Yunani & Timur)</h2>
+            <div class="sub-section">
+                <h3>a. Yunani Kuno</h3>
+                <p><strong>Fokus:</strong> Nalar, Etika, dan Logika. Pendidikan untuk menemukan kebenaran (Socrates) dan membentuk Negara Ideal (Plato).</p>
+                <ul>
+                    <li><strong>Socrates:</strong> Metode tanya jawab (*Socratic Method*).</li>
+                    <li><strong>Aristoteles:</strong> Pendidikan seimbang (moral, intelektual, fisik) dari pengalaman empiris.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="timeline-card">
+            <h2>2. Masa Abad Pertengahan</h2>
+            <div class="sub-section">
+                <h3>Pengaruh Agama</h3>
+                <p><strong>Fokus:</strong> Religius, Moral, dan Dogmatis. Tujuan untuk mendekatkan manusia pada nilai agama.</p>
+                <ul>
+                    <li><strong>St. Augustine & Thomas Aquinas:</strong> Menggabungkan nalar Aristoteles dengan bingkai iman Kristen.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="timeline-card">
+            <h2>3. Masa Modern Awal (Renaisans & Pencerahan)</h2>
+            <div class="sub-section">
+                <h3>Pusat pada Manusia & Alam</h3>
+                <p>Transisi dari fokus dogma ke fokus **Humanisme** dan ilmu alam.</p>
+                <ul>
+                    <li><strong>John Locke:</strong> Anak adalah *Tabula Rasa* (kertas kosong), dibentuk oleh pengalaman.</li>
+                    <li><strong>J.J. Rousseau:</strong> Pendidikan harus mengikuti **alam** dan potensi alami anak.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="timeline-card">
+            <h2>4. Masa Kontemporer (Abad 20–Sekarang)</h2>
+            <div class="sub-section">
+                <h3>Berbagai Aliran & Pragmatisme</h3>
+                <p>Era **Diversifikasi** metode, dari penguasaan materi inti hingga perubahan sosial.</p>
+                <ul>
+                    <li><strong>John Dewey (Pragmatisme):</strong> Pendidikan harus berbasis **pengalaman** (*Learning by Doing*).</li>
+                    <li>**Konstruktivisme (Piaget/Vygotsky):** Pengetahuan dibangun aktif oleh siswa.</li>
+                    <li>**Freire:** Pendidikan harus **membebaskan** (menolak *banking education*).</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="game-section">
+            <h2 class="judul-game">🎮 GAME SERU: TEBAK TOKOH FILSAFAT 🧠</h2>
+            <p>Uji pemahamanmu! Siapakah tokoh di balik kutipan atau konsep kunci berikut?</p>
+            
+            <div id="soal-kuis"></div>
+            
+            <div class="pilihan-container">
+                <button class="tombol-pilihan" id="pilihan-a" onclick="jawabKuis(0)"></button>
+                <button class="tombol-pilihan" id="pilihan-b" onclick="jawabKuis(1)"></button>
+                <button class="tombol-pilihan" id="pilihan-c" onclick="jawabKuis(2)"></button>
+            </div>
+            
+            <p id="hasil"></p>
+            <button class="tombol-pilihan" id="next-button" style="display:none; margin-top: 20px;" onclick="lanjutKuis()">Soal Berikutnya</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Timeline & Game Interaktif Filsafat Pendidikan | Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    </footer>
+
+    <script>
+        const kuisData = [
+            {
+                soal: "Konsep kuncinya adalah 'Tabula Rasa' (anak lahir seperti kertas kosong). Siapakah tokoh ini?",
+                pilihan: ["Jean-Jacques Rousseau", "John Locke", "Plato"],
+                jawabanBenarIndex: 1,
+            },
+            {
+                soal: "Saya percaya pendidikan harus berpusat pada 'pengalaman' (*learning by doing*) dan sekolah adalah laboratorium kehidupan. Siapakah saya?",
+                pilihan: ["John Dewey", "Aristoteles", "Konfusius"],
+                jawabanBenarIndex: 0,
+            },
+            {
+                soal: "Saya mengembangkan metode tanya jawab untuk memancing peserta didik menemukan kebenaran sendiri. Siapakah saya?",
+                pilihan: ["Thomas Aquinas", "Skinner", "Socrates"],
+                jawabanBenarIndex: 2,
+            },
+            {
+                soal: "Fokus pendidikan adalah membebaskan, bukan menindas, dan menolak model 'banking education'. Siapakah tokoh filsafat kritis ini?",
+                pilihan: ["Paulo Freire", "Froebel", "Montaigne"],
+                jawabanBenarIndex: 0,
+            },
+            {
+                soal: "Tokoh yang mempopulerkan Pendidikan Anak Usia Dini (PAUD) dan mendirikan 'Kindergarten'?",
+                pilihan: ["John Locke", "Froebel", "Plato"],
+                jawabanBenarIndex: 1,
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        const soalKuisElement = document.getElementById('soal-kuis');
+        const hasilElement = document.getElementById('hasil');
+        const nextButton = document.getElementById('next-button');
+        const pilihanButtons = [
+            document.getElementById('pilihan-a'),
+            document.getElementById('pilihan-b'),
+            document.getElementById('pilihan-c')
+        ];
+
+        function muatKuis() {
+            if (currentQuestionIndex < kuisData.length) {
+                const kuis = kuisData[currentQuestionIndex];
+                soalKuisElement.textContent = kuis.soal;
+                
+                pilihanButtons.forEach((button, index) => {
+                    button.textContent = kuis.pilihan[index];
+                    button.disabled = false;
+                    button.style.backgroundColor = '#007bff'; // Reset warna
+                });
+                hasilElement.textContent = '';
+                nextButton.style.display = 'none';
+            } else {
+                soalKuisElement.textContent = "🥳 Selamat! Kamu telah menyelesaikan semua soal kuis filsafat!";
+                pilihanButtons.forEach(button => button.style.display = 'none');
+                nextButton.style.display = 'none';
+            }
+        }
+
+        function jawabKuis(pilihanIndex) {
+            const kuis = kuisData[currentQuestionIndex];
+            const pilihanYangDipilih = pilihanButtons[pilihanIndex];
+
+            // Disable semua tombol setelah menjawab
+            pilihanButtons.forEach(button => button.disabled = true);
+
+            if (pilihanIndex === kuis.jawabanBenarIndex) {
+                hasilElement.innerHTML = '<span class="correct">🎉 Benar! Itu adalah jawaban yang tepat.</span>';
+                pilihanYangDipilih.style.backgroundColor = '#4CAF50'; // Hijau
+            } else {
+                hasilElement.innerHTML = '<span class="incorrect">❌ Salah. Jawabannya adalah ' + kuis.pilihan[kuis.jawabanBenarIndex] + '.</span>';
+                pilihanYangDipilih.style.backgroundColor = '#ff5722'; // Merah
+                pilihanButtons[kuis.jawabanBenarIndex].style.backgroundColor = '#4CAF50'; // Tunjukkan jawaban benar
+            }
+            
+            nextButton.style.display = 'block';
+        }
+
+        function lanjutKuis() {
+            currentQuestionIndex++;
+            muatKuis();
+        }
+
+        // Jalankan kuis saat halaman dimuat
+        window.onload = muatKuis;
+    </script>
+
+</body>
+</html>
